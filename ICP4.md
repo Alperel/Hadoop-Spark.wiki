@@ -98,7 +98,7 @@ select * from (select title,avg(rating) as average from movies,ratings,users whe
 
 1. Hadoop 2009: http://www.slideshare.net/cloudera/hw09-hadoop-development-at-facebook-hive-and-hdfs
 
-2.Facebook Data Team: http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation
+2. Facebook Data Team: http://www.slideshare.net/zshao/hive-data-warehousing-analytics-on-hadoop-presentation
 
 3. Hive Examples: https://umkc.box.com/s/1dcugk08caqzitgqvrthiqe5n6sgznd5
 
