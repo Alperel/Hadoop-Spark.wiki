@@ -1,4 +1,4 @@
-### 1. Use Sqoop to import and export mySQL Tables to HDFS.
+## 1. Using Sqoop to Import and Export MySQL Tables to HDFS.
 
 1) See the databases that are already in MySQL.
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP5/1.PNG)
