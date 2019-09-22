@@ -91,8 +91,8 @@ select country,SUM(gold) from olympic GROUP BY country;
 List all the movies with its genre where the movie genre is Action or Drama and the average movie rating is in between 4.4 -4.9 and only the male users rate the movie.
 select * from (select title,avg(rating) as average from movies,ratings,users where ratings.userId=users.user_id and users.gender='M' and movies.movieId=ratings.movieId and (genres like '%Action%' or genres like '%Drama%') group by title) as filtered where filtered.average between 4.4 AND 4.9 order by filtered.average desc;
 
-https://github.com/Alperel/Hadoop-Spark/blob/master/ICP4/33.png
-https://github.com/Alperel/Hadoop-Spark/blob/master/ICP4/34.png
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP4/33.png)
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP4/34.png)
 
 ### References
 
