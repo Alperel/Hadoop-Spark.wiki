@@ -79,6 +79,66 @@ A proximity search looks for documents where two or more separately matching ter
 
 ## 2) Execute 5 Queries on Solr Using Books Dataset:
 
+### Books Dataset
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/11.png)
+
+### Query 1) Search using the operator "AND"
+
+To print book name, author name, genre, and price of fantasy books written by George R. R. Martin in ascending order from the first 5 records.
+
+**Output Type: json**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/24.png)
+
+**Output Type: Csv**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/25.png)
+
+### Query 2) Range Search
+
+To select the book name, price, and author where the books is priced between 5$ and 7$.
+
+**Output Type: json**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/26.png)
+
+**Output Type: Csv**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/27.png)
+
+### Query 3) Boost Search
+
+Giving a specific phrase a higher relevance is called boosting.
+Select books from top 10 records where series contains "Chronicles".
+
+**Output Type: json**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/28.png)
+
+**Output Type: Csv**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/29.png)
+
+### Query 4) Fuzzy Search
+
+Fuzzy query matches terms "close" to a specified base term. You specify an allowed maximum edit distance, and any terms within that edit distance from the base term are matched.
+
+**Test with an irrelevant word**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/30.png)
+
+**Trying to find the name "George"**
+
+**Output Type: json**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/31.png)
+
+**Output Type: Csv**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/32.png)
+
+
 
 
 ### References
