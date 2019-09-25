@@ -138,15 +138,36 @@ Fuzzy query matches terms "close" to a specified base term. You specify an allow
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/32.png)
 
+### Query 5) Proximity Search
+
+A proximity search looks for documents where two or more separately matching term occurrences are within a specified distance
+
+**Test with a narrow scope**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/33.png)
+
+**Range: 10 words**
+
+**Output Type: json**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/34.png)
+
+**Output Type: Csv**
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP6/35.png)
+
 
 
 
 ### References
 
-[http://blog.mikemccandless.com/2011/03/lucenes-fuzzyquery-is-100-times-faster.html](http://blog.mikemccandless.com/2011/03/lucenes-fuzzyquery-is-100-times-faster.html)
+1.[http://blog.mikemccandless.com/2011/03/lucenes-fuzzyquery-is-100-times-faster.html](http://blog.mikemccandless.com/2011/03/lucenes-fuzzyquery-is-100-times-faster.html)
 
+2.[https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html](https://lucene.apache.org/solr/guide/6_6/the-standard-query-parser.html)
 
+3.[http://www.lucenetutorial.com/lucene-vs-solr.html](http://www.lucenetutorial.com/lucene-vs-solr.html)
 
+4.[https://lucene.apache.org/solr/](https://lucene.apache.org/solr/)
 
 
 
