@@ -4,7 +4,11 @@
 
 ### Displaying All KeySpaces
 
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP7/10.PNG)
+
 ### Use the Selected KeySpace
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/ICP7/11.PNG)
 
 ### Creating a New Table named "employees"
 
