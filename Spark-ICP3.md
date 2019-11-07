@@ -34,7 +34,23 @@
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/6.png)
 
+### Based on "treatment", use Groupby Query 
 
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/15.png)
+
+#### Output
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/16.png)
+
+## Part-2
+
+### Application of basic queries, joins and aggregate functions
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/11.png)
+
+#### Output
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/12.png)
 
 
 
