@@ -1,6 +1,6 @@
 ## Part 1
 
-#### Creating data frames on importing the dataset
+### Creating data frames on importing the dataset
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/8.png)
 
@@ -8,7 +8,7 @@
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/4.png)
 
-#### Save the data to a file
+### Save the data to a file
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/1.png)
 
@@ -18,7 +18,7 @@
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/14.png)
 
-#### Checking for duplicate records in the dataset
+### Checking for duplicate records in the dataset
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/2.png)
 
@@ -26,7 +26,7 @@
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/10.png)
 
-#### Application of Union Operation and ordering the output by Country Name alphabetically
+### Application of Union Operation and ordering the output by Country Name alphabetically
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/3.png)
 
