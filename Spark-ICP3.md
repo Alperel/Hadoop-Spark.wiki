@@ -14,5 +14,29 @@
 
 #### Output
 
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/13.png)
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/14.png)
+
+#### Checking for duplicate records in the dataset
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/2.png)
+
+#### Output
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/10.png)
+
+#### Application of Union Operation and ordering the output by Country Name alphabetically
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/3.png)
+
+#### Output
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-3/6.png)
+
+
+
+
+
 
 
