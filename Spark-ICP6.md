@@ -28,5 +28,8 @@
 
 ### 1. Applying Label Propagation Algorithm
 
-![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/7.png)
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/bonus_1.png)
 
+### 2. Applying BFS Algorithm
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/bonus_2.png)
