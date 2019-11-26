@@ -18,9 +18,11 @@
 
 ![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/5.png)
 
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/6.png)
+
 ### 5. Saving Created Graphs
 
-![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/6.png)
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-6/7.png)
 
 ## BONUS
 
