@@ -37,6 +37,41 @@ Writing a spark program to create graph by using imported datasets and graphX
 
 #### Vertex In-Degree
 
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/7.png)
+
+#### Vertex Out-Degree
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/8.png)
+
+#### Applying the motif findings
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/9.png)
+
+### Bonus
+
+#### Vertex Degree
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/10.png)
+
+#### Some of the most common destinations in the dataset, from one destination to another
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/12.png)
+
+#### Also locations with the highest in/out ratio
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/12.png)
+
+#### Saving graphs to a file
+
+![](https://github.com/Alperel/Hadoop-Spark/blob/master/Spark%20ICP-5/13.png)
+
+
+
+
+
+
+
+
 
 
 
